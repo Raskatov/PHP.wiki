@@ -1,0 +1,14 @@
+; //string(11) "Ivan Petrov"
+ECHO И PRINT НЕ СОВСЕМ ФУНКЦИИ
+$name = 'Ivan Petrov';
+echo 'Ivan Petrov'; //Ivan Petrov
+print 34 + 90; //124
+print $name; //Ivan Petrov
+СТРОКОВЫЕ ФУНКЦИИ
+• strlen — получить длину строки
+• strpos — поиск подстроки в строке
+• str_replace — замена подстроки в строке
+• substr — получить часть строки 
+ПРИМЕР ИСПОЛЬЗОВАНИЯ СТРОКОВЫХ ФУНКЦИЙ
+$name = 'Ivan Petrov';
+$
